@@ -1,0 +1,13 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: comp3133_mongo
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: comp3133_StudentID_Assigment1
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:
